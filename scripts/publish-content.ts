@@ -64,7 +64,7 @@ function syncAuthors(entries: Array<{ name: string; social?: string }>): string[
 }
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
-const REPO = "gitcoinco/gitcoin_co_30";
+const REPO = "bbray4592-jpg/gitcoin_co_30";
 
 export const CONTENT_TYPES: Record<
   string,
